@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Registro Simple</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <h1>Registro de Participantes</h1>
+
+    <div class="formulario">
+        <input type="text" id="nombre" placeholder="Nombre completo">
+        <input type="text" id="carrera" placeholder="Carrera">
+
+        <select id="universidad">
+            <option value="">Universidad</option>
+            <option value="unsa">UNSA</option>
+            <option value="ucsm">UCSM</option>
+            <option value="ucsp">UCSP</option>
+        </select>
+
+        <select id="tipo">
+            <option value="estudiante">Estudiante</option>
+            <option value="docente">Docente</option>
+            <option value="invitado">Invitado</option>
+        </select>
+
+        <button id="guardar">Guardar</button>
+    </div>
+
+    <!-- Vista Previa -->
+    <div class="preview">
+        <h3>Vista Previa</h3>
+
+        <!-- ESTA ES LA TARJETA REAL -->
+        <div id="tarjetaPreview" class="tarjeta estudiante">
+
+            <img id="logoPreview" src="img/unsa.jpg" class="logo">
+
+            <h2 id="nombrePreview">Nombre</h2>
+            <p id="carreraPreview">Carrera</p>
+            <p id="uniPreview">UNIVERSIDAD</p>
+            <strong id="tipoPreview">ESTUDIANTE</strong>
+
+        </div>
+    </div>
+
+    <h3>Registros Guardados</h3>
+    <div id="registro"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,146 @@
+/* GENERAL */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #f3e8ff, #e0d4f7);
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+/* FORMULARIO */
+.formulario {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 280px;
+    margin: auto;
+}
+
+/* INPUTS */
+input,
+select {
+    margin: 8px;
+    padding: 10px;
+    width: 240px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: 0.2s;
+}
+
+/* efecto focus */
+input:focus,
+select:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 5px rgba(52, 152, 219, 0.5);
+}
+
+/* BOTÓN  */
+button {
+    padding: 10px;
+    width: 260px;
+    background: #2c3e50;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #34495e;
+    transform: scale(1.05);
+}
+
+/* PREVIEW */
+.preview {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+}
+
+/* TARJETA */
+.tarjeta {
+    padding: 20px;
+    color: white;
+    border-radius: 15px;
+    width: 240px;
+    margin-top: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    border: 3px solid white;
+    text-align: center;
+    transition: 0.3s;
+}
+
+/* animación suave */
+.tarjeta:hover {
+    transform: scale(1.05);
+}
+
+/* LOGO */
+.logo {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    background: white;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+/* COLORES TARJETA */
+.estudiante {
+    background: linear-gradient(135deg, #3498db, #2980b9);
+}
+
+.docente {
+    background: linear-gradient(135deg, #8e44ad, #6c3483);
+}
+
+.invitado {
+    background: linear-gradient(135deg, #e67e22, #ca6f1e);
+}
+
+/* REGISTRO */
+#registro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+/* item registro */
+.itemRegistro {
+    width: 300px;
+    padding: 12px;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+    text-align: center;
+}
+
+/* hover */
+.itemRegistro:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+/* colores registro */
+.itemRegistro.estudiante {
+    background: #3498db;
+}
+
+.itemRegistro.docente {
+    background: #8e44ad;
+}
+
+.itemRegistro.invitado {
+    background: #e67e22;
+}
